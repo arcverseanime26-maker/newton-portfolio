@@ -3,112 +3,128 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Olojo Dotun Newton — Web Developer & Creator</title>
+<title>Olojo Oluwasayemidotun Newton - Web Developer & Creator</title>
 <style>
-*{box-sizing:border-box;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-body{margin:0;background:#f8fafc;color:#0f172a}
-header{background:#0f172a;color:#fff;padding:60px 20px;text-align:center}
-header img{width:150px;height:150px;object-fit:cover;border-radius:50%;border:4px solid #10b981}
-header h1{margin:16px 0 6px;font-size:30px}
-header p{color:#94a3b8;margin:0;font-size:16px}
-.btn{display:inline-block;margin-top:18px;background:#10b981;color:#fff;padding:12px 24px;border-radius:30px;text-decoration:none;font-weight:700}
-.btn2{display:inline-block;margin-top:18px;margin-left:8px;background:#fff;color:#0f172a;padding:12px 24px;border-radius:30px;text-decoration:none;font-weight:700}
-section{max-width:900px;margin:0 auto;padding:32px 20px}
-.card{background:#fff;border-radius:16px;padding:22px;margin-top:18px;box-shadow:0 4px 14px rgba(0,0,0,0.06)}
-.card h3{margin:0 0 8px}
-.card p{color:#475569;line-height:1.6}
-.tag{display:inline-block;background:#ecfdf5;color:#059669;padding:5px 10px;border-radius:20px;font-size:12px;font-weight:700;margin:4px 4px 0 0}
-.about{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
-.about img{width:180px;height:220px;object-fit:cover;border-radius:16px}
-footer{background:#0f172a;color:#94a3b8;text-align:center;padding:24px;font-size:13px}
-a{color:#059669}
-@media(max-width:600px){.about{flex-direction:column;text-align:center}}
+  *{margin:0;padding:0;box-sizing:border-box;font-family:Inter,system-ui,Arial,sans-serif}
+  body{background:#1A120B;color:#F5EFE6;line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1100px;margin:auto;padding:0 20px}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+  nav b{font-size:20px} nav b span{color:#E8B84B}
+  nav div{display:flex;gap:22px;font-size:14px;opacity:.9}
+  .btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:700;font-size:14px}
+  .btn-gold{background:#E8B84B;color:#1A120B}
+  .btn-line{border:1px solid #F5EFE6;color:#F5EFE6}
+  .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding:50px 0 60px}
+  .pill{display:inline-block;background:#2E2115;border:1px solid #3D2C1A;padding:6px 14px;border-radius:999px;font-size:13px;margin-bottom:18px}
+  h1{font-size:54px;line-height:1.05;letter-spacing:-1px}
+  h1 span{color:#E8B84B}
+  .hero p{margin:18px 0 24px;opacity:.85;font-size:17px;max-width:520px}
+  .hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+  .photo{width:100%;max-width:360px;aspect-ratio:1/1;object-fit:cover;border-radius:24px;border:3px solid #E8B84B}
+  .photo2{width:100%;border-radius:20px;border:2px solid #E8B84B;object-fit:cover;aspect-ratio:4/5}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:10px 0 60px}
+  .stat{background:#2E2115;border:1px solid #3D2C1A;border-radius:16px;padding:18px;text-align:center}
+  .stat b{font-size:26px;color:#E8B84B;display:block}
+  .stat span{font-size:13px;opacity:.8}
+  h2{font-size:32px;margin-bottom:8px} .sub{opacity:.75;margin-bottom:24px}
+  .card{background:#F5EFE6;color:#1A120B;border-radius:20px;padding:28px;margin-bottom:22px}
+  .card h3{font-size:22px;margin-bottom:8px}
+  .card p{opacity:.85;font-size:15px}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+  .tag{background:#1A120B;color:#F5EFE6;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:600}
+  .tag-gold{background:#E8B84B;color:#1A120B}
+  ul{margin:12px 0 0 18px;font-size:15px}
+  .skills{display:flex;flex-wrap:wrap;gap:10px}
+  .skill{background:#2E2115;border:1px solid #E8B84B;padding:9px 16px;border-radius:999px;font-size:14px}
+  .contact{background:#E8B84B;color:#1A120B;border-radius:20px;padding:32px;text-align:center;margin:50px 0}
+  .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;align-items:center}
+  footer{text-align:center;opacity:.6;padding:20px 0 30px;font-size:13px}
+  @media(max-width:768px){.hero{grid-template-columns:1fr}.about-grid{grid-template-columns:1fr}h1{font-size:38px}.stats{grid-template-columns:repeat(2,1fr)}nav div{display:none}}
 </style>
 </head>
 <body>
+<div class="wrap">
 
-<header>
-<img src="photo1.jpg" alt="Olojo Dotun Newton">
-<h1>Olojo Oluwasayemi Dotun Newton</h1>
-<p>Web Developer & Creator | Lagos, Nigeria</p>
-<p style="margin-top:10px;color:#cbd5e1">I build simple, practical web applications that real businesses use every day.</p>
-<a class="btn" href="https://wa.me/2347076317036">Contact on WhatsApp</a>
-<a class="btn2" href="mailto:olojonewton@gmail.com">Email Me</a>
-</header>
+<nav><b>Newton<span>.</span> Olojo</b><div><a href="#work">Work</a><a href="#skills">Skills</a><a href="#about">About</a></div><a class="btn btn-gold" href="#contact">Hire Me</a></nav>
 
-<section>
-<h2>About Me</h2>
-<div class="card about">
-<img src="photo2.jpg" alt="Dotun Newton">
+<section class="hero">
 <div>
-<p>Hello, I am Dotun. I am a web developer focused on building clean, mobile-friendly applications that solve real problems.</p>
-<p>I work with HTML, CSS, JavaScript, and modern deployment tools like Vercel. My approach is simple: understand the business need, build a working solution, test it with real users, and improve it step by step.</p>
-<p><b>Currently:</b> Building tools for small businesses and growing my anime brand, ArcForgeAnime.</p>
+<span class="pill">● Available for Work — Lagos, Nigeria</span>
+<h1>Olojo Oluwasayemidotun<br><span>Newton</span></h1>
+<p><b>Web Developer & Creator</b><br>I build simple, practical web applications that real businesses use every day. Clean, mobile-friendly, and built to solve real problems.</p>
+<div class="hero-btns">
+<a class="btn btn-gold" href="https://wa.me/2347076317036">Contact on WhatsApp →</a>
+<a class="btn btn-line" href="#work">View My Work</a>
 </div>
 </div>
+<img class="photo" src="photo1.jpg" alt="Olojo Oluwasayemidotun Newton">
+</section>
 
-<h2 style="margin-top:32px">Selected Projects</h2>
-
-<div class="card">
-<h3>1. Prime Capital — Loan Management Application</h3>
-<p>A complete loan management system for a real lending business. It helps the owner track members, record loans, manage repayments, and monitor overdue accounts.</p>
-<p><b>Key Features:</b></p>
-<p>• Member and loan registration<br>
-- 3-month repayment plan with 30% interest calculation<br>
-- Support for existing and new loans<br>
-- Partial payments and remaining balance tracking<br>
-- Automatic overdue detection and late fee calculation<br>
-- Option to waive late fees<br>
-- Customer loan application form</p>
-<div><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Vercel</span></div>
-<p style="margin-top:12px"><b>Live Demo:</b> Available on request — this project contains private customer data, so the live link is not public. Contact me for a private demo.</p>
+<div class="stats">
+<div class="stat"><b>2+</b><span>Years Experience</span></div>
+<div class="stat"><b>20+</b><span>Projects Built</span></div>
+<div class="stat"><b>2</b><span>Real Businesses Served</span></div>
+<div class="stat"><b>100%</b><span>Commitment</span></div>
 </div>
 
-<div class="card">
-<h3>2. ArcForgeAnime — Anime Brand & E-Commerce Website</h3>
-<p>An original anime brand and full website built from scratch. It features original stories, character pages, and a complete digital store.</p>
-<p><b>Key Features:</b></p>
-<p>• Original stories: From Dirt to Iron, Wolves of the Ember Pact, Room 402<br>
-- 15 characters with pictures and voting system built with JavaScript<br>
-- Free Chapter 1 reading pages with cliffhanger to drive sales<br>
-- Online shop with $1 launch product connected to Gumroad<br>
-- Email signup — Join the Forge — connected to Formspree<br>
-- Mobile-friendly design, deployed with Vercel and managed with GitHub</p>
-<div><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Vercel</span><span class="tag">Gumroad</span><span class="tag">E-Commerce</span></div>
-<p style="margin-top:12px"><a href="https://arcforgeanime.vercel.app" target="_blank">View Live Website →</a></p>
-<p style="margin-top:6px"><a href="https://www.youtube.com/@ArcForgeAnime" target="_blank">Visit YouTube Channel →</a></p>
+<section id="about">
+<div class="about-grid">
+<img class="photo2" src="photo2.jpg" alt="Olojo Oluwasayemidotun Newton">
+<div>
+<h2>About Me</h2><p class="sub">I focus on simple tools that work, not complicated code.</p>
+<p style="opacity:.85">I am a Web Developer and Creator based in Lagos, Nigeria. I help small businesses go online with websites, stores, and management tools that are easy to use on a phone. My work is practical: if a business owner cannot use it easily, it is not finished.</p>
+<p style="opacity:.85;margin-top:12px">I handle everything from design to deployment — building, launching on Vercel, and making sure it works well on mobile.</p>
 </div>
-
-<h2 style="margin-top:32px">Skills</h2>
-<div class="card">
-<span class="tag">HTML & CSS</span>
-<span class="tag">JavaScript</span>
-<span class="tag">Responsive Web Design</span>
-<span class="tag">Vercel Deployment</span>
-<span class="tag">GitHub</span>
-<span class="tag">Canva Design</span>
-<span class="tag">CapCut Video</span>
-<span class="tag">Google Flow (Veo)</span>
-<span class="tag">Gumroad Store Setup</span>
-<span class="tag">Formspree Forms</span>
-<span class="tag">Customer Service</span>
-<span class="tag">Sales & Communication</span>
-<span class="tag">Content Creation</span>
-</div>
-
-<h2 style="margin-top:32px">Contact</h2>
-<div class="card">
-<p><b>Location:</b> Ikosi, Ketu, Lagos, Nigeria</p>
-<p><b>Phone / WhatsApp:</b> +234 707 631 7036</p>
-<p><b>Email:</b> olojonewton@gmail.com</p>
-<p><b>Portfolio:</b> https://newtonolojo.vercel.app</p>
-<p>I am open to freelance projects, collaborations, and full-time opportunities.</p>
-<a class="btn" href="https://wa.me/2347076317036">Start a Project on WhatsApp</a>
 </div>
 </section>
 
-<footer>
-© 2026 Olojo Dotun Newton. All rights reserved.
-</footer>
+<section id="work" style="margin-top:50px">
+<h2>Selected Work</h2><p class="sub">Real projects for real people.</p>
+
+<div class="card">
+<h3>01 — Prime Capital</h3>
+<p><b>Loan Management Application — Built for a real lending business in Lagos.</b><br>Replaced manual paper records with a clean system for tracking loans, repayments, and customer data.</p>
+<ul>
+<li>Complete loan tracking, repayment history, and customer records</li>
+<li>Admin dashboard to manage all loans in one place</li>
+<li>Mobile-friendly design for use on the go</li>
+</ul>
+<div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Vercel</span><span class="tag tag-gold">Live Business Tool</span></div>
+<a href="#" style="font-weight:800">View Live Website →</a>
+</div>
+
+<div class="card">
+<h3>02 — ArcForgeAnime</h3>
+<p><b>Anime Brand & E-Commerce Website — Built from scratch.</b><br>An original anime brand with stories, characters, and a complete digital store.</p>
+<ul>
+<li>Original stories: From Dirt to Iron, Wolves of the Ember Pact, Room 402</li>
+<li>15 characters with pictures and voting system built with JavaScript</li>
+<li>Free Chapter 1 reading pages with cliffhanger to drive sales</li>
+<li>Online shop with $1 launch product connected to Gumroad</li>
+<li>Email signup — Join the Forge — connected to Formspree</li>
+<li>Mobile-friendly design, deployed with Vercel and managed with GitHub</li>
+</ul>
+<div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Vercel</span><span class="tag">Gumroad</span><span class="tag tag-gold">E-Commerce</span></div>
+<a href="#" style="font-weight:800">View Live Website →</a> &nbsp; | &nbsp; <a href="#" style="font-weight:800">Visit YouTube Channel →</a>
+</div>
+</section>
+
+<section id="skills" style="margin-top:40px">
+<h2>Skills</h2><p class="sub">What I can do for you.</p>
+<div class="skills">
+<span class="skill">HTML & CSS</span><span class="skill">JavaScript</span><span class="skill">Responsive Web Design</span><span class="skill">Vercel Deployment</span><span class="skill">GitHub</span><span class="skill">Canva Design</span><span class="skill">Google Flow (Veo)</span><span class="skill">Gumroad Store Setup</span><span class="skill">Formspree Forms</span><span class="skill">Customer Service</span><span class="skill">Sales & Communication</span><span class="skill">Content Creation</span>
+</div>
+</section>
+
+<div class="contact" id="contact">
+<h2>Let's build something that works.</h2>
+<p style="margin:10px 0 20px">Need a website, store, or business tool? I will build it simple, fast, and mobile-friendly.</p>
+<a href="https://wa.me/2347076317036" style="background:#1A120B;color:white;padding:14px 26px;border-radius:999px;display:inline-block;font-weight:800">Message Me on WhatsApp</a>
+<p style="margin-top:14px;font-size:14px">Or email me: <a href="mailto:olojonewton@gmail.com" style="font-weight:800;text-decoration:underline">olojonewton@gmail.com</a></p>
+</div>
+
+<footer>© 2026 Olojo Oluwasayemidotun Newton — Lagos, Nigeria. Built with HTML, CSS & JavaScript.</footer>
+</div>
 </body>
 </html>
